@@ -9,7 +9,7 @@ echo.
 if not exist "datos" mkdir datos
 if not exist "graficas" mkdir graficas
 
-:: 1. Compilar y ejecutar benchmark principal (si ya esta implementado)
+:: 1. Compilar y ejecutar benchmark principal
 echo [1/4] Compilando benchmark.cpp...
 g++ -O2 c++/benchmark.cpp -o c++/benchmark.exe
 if %errorlevel% neq 0 (
@@ -21,7 +21,7 @@ echo [2/4] Ejecutando benchmark principal...
 .\c++\benchmark.exe
 echo.
 
-:: 2. Compilar y ejecutar extra de Localidad Espacial
+:: 2. Compilar y ejecutar Localidad Espacial
 echo [3/4] Compilando y ejecutando extra_localidad.cpp...
 g++ -O2 c++/extra_localidad.cpp -o c++/extra_localidad.exe
 if %errorlevel% neq 0 (
