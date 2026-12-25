@@ -1,0 +1,7 @@
+# Ejecutables de C++
+*.exe
+c++/extra_localidad.exe
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
