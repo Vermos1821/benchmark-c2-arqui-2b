@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 # 1. Leer el archivo CSV con los datos del benchmark
-datos = pd.read_csv('resultados.csv')
+datos = pd.read_csv('datos/resultados.csv')
 
 # ---------------------------------------------------------
 # GRÁFICA 1: El "Efecto Escalón" (Latencia vs Tamaño)
@@ -44,7 +44,7 @@ for i, fila in datos_memoria.iterrows():
   )
 
 plt.tight_layout()
-plt.savefig('grafica_latencia_escalon.png', dpi=300)  # Guarda imagen HD
+plt.savefig('graficas/grafica_latencia_escalon.png', dpi=300)  # Guarda imagen HD
 plt.show()  # Muestra la ventana interactiva
 
 # ---------------------------------------------------------
@@ -86,5 +86,5 @@ for barra in barras:
     )
 
 plt.tight_layout()
-plt.savefig('grafica_ancho_banda.png', dpi=300)  # Guarda imagen HD
+plt.savefig('graficas/grafica_ancho_banda.png', dpi=300)  # Guarda imagen HD
 plt.show()

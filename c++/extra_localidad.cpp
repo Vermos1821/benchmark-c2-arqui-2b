@@ -59,7 +59,7 @@ int main() {
     // ---------------------------------------------------------
     // 3. EXPORTAR A CSV PARA GRAFICAR EN PYTHON
     // ---------------------------------------------------------
-    ofstream archivo("resultados_localidad.csv");
+    ofstream archivo("../datos/resultados_localidad.csv");
     if (archivo.is_open()) {
         archivo << "Metodo,Tiempo_ms\n";
         archivo << "Row-Major (Filas)," << tiempo_filas_ms << "\n";
