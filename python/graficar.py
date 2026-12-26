@@ -85,6 +85,8 @@ for barra in barras:
         fontweight='bold',
     )
 
+plt.ylim(top=promedios.max() * 1.8)
+
 plt.tight_layout()
 plt.savefig('graficas/grafica_ancho_banda.png', dpi=300)  # Guarda imagen HD
 plt.show()
