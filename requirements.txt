@@ -1,0 +1,5 @@
+# Dependencias de Python para la generacion de graficas
+# Proyecto C2 - Arquitectura de Computadores 
+
+pandas
+matplotlib
