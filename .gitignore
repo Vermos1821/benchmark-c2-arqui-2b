@@ -5,3 +5,6 @@ c++/extra_localidad.exe
 # Archivos temporales de Python
 __pycache__/
 *.pyc
+
+# Registros locales de hardware
+datos/hardware/
